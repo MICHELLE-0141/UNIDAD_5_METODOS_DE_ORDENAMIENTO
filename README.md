@@ -1,7 +1,7 @@
 #
 # UNIDAD_5_METODOS_DE_ORDENAMIENTO
 
-#Datos del alumno
+# Datos del alumno
 #
 NOMBRE: Anel Michelle Marínez Martínez
 
@@ -11,7 +11,7 @@ NOMBRE: Nadia Ived Martínez Miranda
 
 NÚMERO DE CONTROL: 25410167
 #
-NOMBRE: Fatima Hinpojos Palma
+NOMBRE: Fatima Hinojos Palma
 
 NÚMERO DE CONTROL: 25410152
 #
